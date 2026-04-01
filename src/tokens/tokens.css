@@ -1,0 +1,310 @@
+/* ============================================================
+   Employee DS — Design Tokens
+   Generated from Figma file: System (phO3gmnEqaQtSDermd3aaw)
+   Palette: Tailwind Stone + semantic roles
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   Primitives (hidden from property pickers — internal use)
+   ------------------------------------------------------------ */
+:root {
+  /* Stone scale */
+  --stone-50:  #fafaf9;
+  --stone-100: #f5f5f4;
+  --stone-200: #e7e5e4;
+  --stone-300: #d6d3d1;
+  --stone-400: #a8a29e;
+  --stone-500: #78716c;
+  --stone-600: #57534e;
+  --stone-700: #44403c;
+  --stone-800: #292524;
+  --stone-900: #1c1917;
+  --stone-950: #0c0a09;
+
+  /* Status primitives */
+  --red-50:    #fef2f2;
+  --red-100:   #fee2e2;
+  --red-400:   #f87171;
+  --red-500:   #ef4444;
+  --red-600:   #dc2626;
+  --red-700:   #b91c1c;
+  --red-800:   #991b1b;
+  --red-950:   #450a0a;
+
+  --green-50:  #f0fdf4;
+  --green-100: #dcfce7;
+  --green-400: #4ade80;
+  --green-500: #22c55e;
+  --green-600: #16a34a;
+  --green-700: #15803d;
+  --green-800: #166534;
+  --green-950: #052e16;
+
+  --blue-50:   #eff6ff;
+  --blue-100:  #dbeafe;
+  --blue-400:  #60a5fa;
+  --blue-500:  #3b82f6;
+  --blue-600:  #2563eb;
+  --blue-700:  #1d4ed8;
+  --blue-800:  #1e40af;
+  --blue-950:  #172554;
+
+  --amber-50:  #fffbeb;
+  --amber-100: #fef3c7;
+  --amber-300: #fcd34d;
+  --amber-400: #fbbf24;
+  --amber-500: #f59e0b;
+  --amber-600: #d97706;
+  --amber-700: #b45309;
+  --amber-800: #92400e;
+  --amber-950: #451a03;
+}
+
+/* ============================================================
+   Light mode (default)
+   ============================================================ */
+:root {
+  /* --- Backgrounds --- */
+  --color-bg-base:                    var(--stone-50);
+  --color-bg-subtle:                  var(--stone-100);
+  --color-bg-strong:                  var(--stone-200);
+  --color-bg-inverted:                var(--stone-950);
+
+  --color-bg-action-primary-default:  var(--stone-950);
+  --color-bg-action-primary-hover:    var(--stone-900);
+  --color-bg-action-primary-pressed:  var(--stone-800);
+  --color-bg-action-secondary-default:var(--stone-100);
+  --color-bg-action-secondary-hover:  var(--stone-200);
+  --color-bg-action-secondary-pressed:var(--stone-300);
+  --color-bg-action-tertiary-default: var(--stone-50);
+  --color-bg-action-tertiary-hover:   var(--stone-100);
+  --color-bg-action-tertiary-pressed: var(--stone-200);
+
+  --color-bg-status-neutral:          var(--stone-200);
+  --color-bg-status-danger:           var(--red-100);
+  --color-bg-status-success:          var(--green-100);
+  --color-bg-status-new:              var(--blue-100);
+  --color-bg-status-warning:          var(--amber-100);
+
+  --color-bg-fill-neutral:            var(--stone-100);
+  --color-bg-fill-danger:             var(--red-50);
+  --color-bg-fill-success:            var(--green-50);
+  --color-bg-fill-new:                var(--blue-50);
+  --color-bg-fill-warning:            var(--amber-50);
+
+  --color-bg-input-active:            var(--stone-50);
+
+  --color-bg-alpha-stone-4:           rgba(12, 10, 9, 0.04);
+  --color-bg-alpha-stone-16:          rgba(12, 10, 9, 0.16);
+  --color-bg-alpha-stone-24:          rgba(12, 10, 9, 0.24);
+
+  /* --- Text --- */
+  --color-text-default:               var(--stone-900);
+  --color-text-weak:                  var(--stone-600);
+  --color-text-weaker:                var(--stone-400);
+  --color-text-weakest:               var(--stone-300);
+  --color-text-inverted:              var(--stone-50);
+
+  --color-text-action-primary:        var(--stone-50);
+  --color-text-action-secondary:      var(--stone-700);
+  --color-text-action-tertiary:       var(--stone-700);
+
+  --color-text-status-neutral:        var(--stone-700);
+  --color-text-status-danger:         var(--red-700);
+  --color-text-status-success:        var(--green-700);
+  --color-text-status-new:            var(--blue-700);
+  --color-text-status-warning:        var(--amber-800);
+
+  --color-text-input-default:         var(--stone-600);
+  --color-text-input-hover:           var(--stone-800);
+  --color-text-input-active:          var(--stone-800);
+
+  /* --- Borders --- */
+  --color-border-subtle:              var(--stone-200);
+  --color-border-strong:              var(--stone-300);
+  --color-border-stronger:            var(--stone-400);
+
+  --color-border-status-neutral:      var(--stone-300);
+  --color-border-status-danger:       var(--red-400);
+  --color-border-status-success:      var(--green-400);
+  --color-border-status-new:          var(--blue-400);
+  --color-border-status-warning:      var(--amber-500);
+
+  --color-border-data-default:        var(--stone-400);
+  --color-border-input-default:       var(--stone-400);
+  --color-border-input-hover:         var(--stone-400);
+
+  /* --- Icons --- */
+  --color-icon-default:               var(--stone-950);
+  --color-icon-weak:                  var(--stone-900);
+  --color-icon-weaker:                var(--stone-600);
+  --color-icon-weakest:               var(--stone-400);
+
+  --color-icon-action-primary:        var(--stone-50);
+  --color-icon-action-secondary:      var(--stone-700);
+  --color-icon-action-tertiary:       var(--stone-700);
+
+  --color-icon-status-neutral:        var(--stone-700);
+  --color-icon-status-danger:         var(--red-700);
+  --color-icon-status-success:        var(--green-700);
+  --color-icon-status-new:            var(--blue-700);
+  --color-icon-status-warning:        var(--amber-800);
+
+  --color-icon-input-toggle-active:   var(--stone-50);
+  --color-icon-input-active:          var(--stone-700);
+
+  /* --- Interaction --- */
+  --color-interaction-alpha-subtle:   rgba(12, 10, 9, 0.16);
+  --color-interaction-alpha-weak:     rgba(12, 10, 9, 0.04);
+  --color-interaction-alpha-strong:   rgba(12, 10, 9, 0.24);
+}
+
+/* ============================================================
+   Dark mode
+   ============================================================ */
+.dark {
+  /* --- Backgrounds --- */
+  --color-bg-base:                    var(--stone-950);
+  --color-bg-subtle:                  var(--stone-900);
+  --color-bg-strong:                  var(--stone-800);
+  --color-bg-inverted:                var(--stone-200);
+
+  --color-bg-action-primary-default:  var(--stone-100);
+  --color-bg-action-primary-hover:    var(--stone-200);
+  --color-bg-action-primary-pressed:  var(--stone-300);
+  --color-bg-action-secondary-default:var(--stone-900);
+  --color-bg-action-secondary-hover:  var(--stone-800);
+  --color-bg-action-secondary-pressed:var(--stone-700);
+  --color-bg-action-tertiary-default: var(--stone-950);
+  --color-bg-action-tertiary-hover:   var(--stone-900);
+  --color-bg-action-tertiary-pressed: var(--stone-950);
+
+  --color-bg-status-neutral:          var(--stone-950);
+  --color-bg-status-danger:           var(--red-950);
+  --color-bg-status-success:          var(--green-950);
+  --color-bg-status-new:              var(--blue-950);
+  --color-bg-status-warning:          var(--amber-950);
+
+  --color-bg-fill-neutral:            var(--stone-900);
+  --color-bg-fill-danger:             var(--red-950);
+  --color-bg-fill-success:            var(--green-950);
+  --color-bg-fill-new:                var(--blue-950);
+  --color-bg-fill-warning:            var(--amber-950);
+
+  --color-bg-input-active:            var(--stone-900);
+
+  --color-bg-alpha-stone-4:           rgba(255, 255, 255, 0.04);
+  --color-bg-alpha-stone-16:          rgba(255, 255, 255, 0.16);
+  --color-bg-alpha-stone-24:          rgba(255, 255, 255, 0.24);
+
+  /* --- Text --- */
+  --color-text-default:               var(--stone-50);
+  --color-text-weak:                  var(--stone-300);
+  --color-text-weaker:                var(--stone-500);
+  --color-text-weakest:               var(--stone-600);
+  --color-text-inverted:              var(--stone-400);
+
+  --color-text-action-primary:        var(--stone-950);
+  --color-text-action-secondary:      var(--stone-300);
+  --color-text-action-tertiary:       var(--stone-100);
+
+  --color-text-status-neutral:        var(--stone-200);
+  --color-text-status-danger:         var(--red-400);
+  --color-text-status-success:        var(--green-400);
+  --color-text-status-new:            var(--blue-400);
+  --color-text-status-warning:        var(--amber-300);
+
+  --color-text-input-default:         var(--stone-300);
+  --color-text-input-hover:           var(--stone-100);
+  --color-text-input-active:          var(--stone-100);
+
+  /* --- Borders --- */
+  --color-border-subtle:              var(--stone-800);
+  --color-border-strong:              var(--stone-700);
+  --color-border-stronger:            var(--stone-600);
+
+  --color-border-status-neutral:      var(--stone-700);
+  --color-border-status-danger:       var(--red-800);
+  --color-border-status-success:      var(--green-800);
+  --color-border-status-new:          var(--blue-800);
+  --color-border-status-warning:      var(--amber-600);
+
+  --color-border-data-default:        var(--stone-300);
+  --color-border-input-default:       var(--stone-600);
+  --color-border-input-hover:         var(--stone-600);
+
+  /* --- Icons --- */
+  --color-icon-default:               var(--stone-50);
+  --color-icon-weak:                  var(--stone-200);
+  --color-icon-weaker:                var(--stone-400);
+  --color-icon-weakest:               var(--stone-600);
+
+  --color-icon-action-primary:        var(--stone-950);
+  --color-icon-action-secondary:      var(--stone-300);
+  --color-icon-action-tertiary:       var(--stone-100);
+
+  --color-icon-status-neutral:        var(--stone-200);
+  --color-icon-status-danger:         var(--red-400);
+  --color-icon-status-success:        var(--green-400);
+  --color-icon-status-new:            var(--blue-400);
+  --color-icon-status-warning:        var(--amber-300);
+
+  --color-icon-input-toggle-active:   var(--stone-900);
+  --color-icon-input-active:          var(--stone-300);
+
+  /* --- Interaction --- */
+  --color-interaction-alpha-subtle:   rgba(255, 255, 255, 0.16);
+  --color-interaction-alpha-weak:     rgba(255, 255, 255, 0.04);
+  --color-interaction-alpha-strong:   rgba(255, 255, 255, 0.24);
+}
+
+/* ============================================================
+   Emerald mode
+   ============================================================ */
+.emerald {
+  /* Inherits light by default — override key values */
+  --color-bg-base:                    #f0fdf4;
+  --color-bg-subtle:                  #dcfce7;
+  --color-bg-strong:                  #bbf7d0;
+  --color-bg-action-primary-default:  #166534;
+  --color-bg-action-primary-hover:    #15803d;
+  --color-bg-action-secondary-default:#dcfce7;
+  --color-bg-action-tertiary-default: #f0fdf4;
+  --color-text-default:               #14532d;
+  --color-text-inverted:              #f0fdf4;
+  --color-border-subtle:              #bbf7d0;
+  --color-border-strong:              #86efac;
+}
+
+/* ============================================================
+   Spacing
+   ============================================================ */
+:root {
+  --spacing-xs:   4px;
+  --spacing-sm:   8px;
+  --spacing-md:   12px;
+  --spacing-lg:   16px;
+  --spacing-xl:   20px;
+  --spacing-xxl:  24px;
+  --spacing-xxxl: 28px;
+}
+
+/* ============================================================
+   Radius
+   ============================================================ */
+:root {
+  --radius-sm:  4px;
+  --radius-md:  8px;
+  --radius-lg:  12px;
+  --radius-xl:  16px;
+  --radius-xxl: 20px;
+}
+
+/* ============================================================
+   Shadow
+   ============================================================ */
+:root {
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.10);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.10);
+}
