@@ -49,15 +49,34 @@
   --blue-800:  #1e40af;
   --blue-950:  #172554;
 
+  /* Amber (Tailwind v4) */
   --amber-50:  #fffbeb;
-  --amber-100: #fef3c7;
-  --amber-300: #fcd34d;
-  --amber-400: #fbbf24;
-  --amber-500: #f59e0b;
-  --amber-600: #d97706;
-  --amber-700: #b45309;
-  --amber-800: #92400e;
-  --amber-950: #451a03;
+  --amber-100: #fef3c6;
+  --amber-200: #fee685;
+  --amber-300: #ffd230;
+  --amber-400: #ffb900;
+  --amber-600: #e17100;
+  --amber-700: #bb4d00;
+  --amber-800: #973c00;
+  --amber-950: #461901;
+
+  /* Slate (Tailwind v4) */
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-300: #cad5e2;
+  --slate-400: #90a1b9;
+  --slate-500: #62748e;
+  --slate-600: #45556c;
+  --slate-700: #314158;
+  --slate-800: #1d293d;
+  --slate-900: #0f172b;
+
+  /* Indigo (Tailwind v4) */
+  --indigo-300: #a3b3ff;
+  --indigo-400: #7c86ff;
+  --indigo-500: #615fff;
+  --indigo-600: #4f39f6;
+  --indigo-700: #432dd7;
 }
 
 /* ============================================================
@@ -128,7 +147,7 @@
   --color-border-status-danger:       var(--red-400);
   --color-border-status-success:      var(--green-400);
   --color-border-status-new:          var(--blue-400);
-  --color-border-status-warning:      var(--amber-500);
+  --color-border-status-warning:      var(--amber-600);
 
   --color-border-data-default:        var(--stone-400);
   --color-border-input-default:       var(--stone-400);
@@ -259,21 +278,138 @@
 }
 
 /* ============================================================
-   Emerald mode
+   Daylight mode — warm amber, high noon (Tailwind v4 amber)
    ============================================================ */
-.emerald {
-  /* Inherits light by default — override key values */
-  --color-bg-base:                    #f0fdf4;
-  --color-bg-subtle:                  #dcfce7;
-  --color-bg-strong:                  #bbf7d0;
-  --color-bg-action-primary-default:  #166534;
-  --color-bg-action-primary-hover:    #15803d;
-  --color-bg-action-secondary-default:#dcfce7;
-  --color-bg-action-tertiary-default: #f0fdf4;
-  --color-text-default:               #14532d;
-  --color-text-inverted:              #f0fdf4;
-  --color-border-subtle:              #bbf7d0;
-  --color-border-strong:              #86efac;
+.daylight {
+  --color-bg-base:                     var(--amber-50);
+  --color-bg-subtle:                   var(--amber-100);
+  --color-bg-strong:                   var(--amber-200);
+  --color-bg-inverted:                 var(--amber-950);
+
+  --color-bg-action-primary-default:   var(--amber-600);
+  --color-bg-action-primary-hover:     var(--amber-700);
+  --color-bg-action-primary-pressed:   var(--amber-800);
+  --color-bg-action-secondary-default: var(--amber-100);
+  --color-bg-action-secondary-hover:   var(--amber-200);
+  --color-bg-action-secondary-pressed: var(--amber-300);
+  --color-bg-action-tertiary-default:  var(--amber-50);
+  --color-bg-action-tertiary-hover:    var(--amber-100);
+  --color-bg-action-tertiary-pressed:  var(--amber-200);
+
+  --color-text-default:                var(--amber-950);
+  --color-text-weak:                   var(--amber-800);
+  --color-text-weaker:                 var(--amber-700);
+  --color-text-weakest:                var(--amber-600);
+  --color-text-inverted:               var(--amber-50);
+  --color-text-action-primary:         var(--amber-50);
+  --color-text-action-secondary:       var(--amber-800);
+  --color-text-action-tertiary:        var(--amber-800);
+
+  --color-border-subtle:               var(--amber-200);
+  --color-border-strong:               var(--amber-300);
+  --color-border-stronger:             var(--amber-400);
+
+  --color-icon-default:                var(--amber-950);
+  --color-icon-weak:                   var(--amber-800);
+  --color-icon-weaker:                 var(--amber-700);
+  --color-icon-weakest:                var(--amber-600);
+  --color-icon-action-primary:         var(--amber-50);
+  --color-icon-action-secondary:       var(--amber-800);
+  --color-icon-action-tertiary:        var(--amber-800);
+
+  --color-interaction-alpha-subtle:    rgba(70, 25, 1, 0.08);
+  --color-interaction-alpha-weak:      rgba(70, 25, 1, 0.04);
+  --color-interaction-alpha-strong:    rgba(70, 25, 1, 0.16);
+}
+
+/* ============================================================
+   Moonlight mode — deep slate, indigo accent (Tailwind v4)
+   ============================================================ */
+.moonlight {
+  --color-bg-base:                     var(--slate-900);
+  --color-bg-subtle:                   var(--slate-800);
+  --color-bg-strong:                   var(--slate-700);
+  --color-bg-inverted:                 var(--slate-200);
+
+  --color-bg-action-primary-default:   var(--indigo-500);
+  --color-bg-action-primary-hover:     var(--indigo-400);
+  --color-bg-action-primary-pressed:   var(--indigo-600);
+  --color-bg-action-secondary-default: var(--slate-800);
+  --color-bg-action-secondary-hover:   var(--slate-700);
+  --color-bg-action-secondary-pressed: var(--slate-700);
+  --color-bg-action-tertiary-default:  var(--slate-900);
+  --color-bg-action-tertiary-hover:    var(--slate-800);
+  --color-bg-action-tertiary-pressed:  var(--slate-700);
+
+  --color-text-default:                var(--slate-200);
+  --color-text-weak:                   var(--indigo-300);
+  --color-text-weaker:                 var(--indigo-500);
+  --color-text-weakest:                var(--indigo-700);
+  --color-text-inverted:               var(--slate-900);
+  --color-text-action-primary:         #ffffff;
+  --color-text-action-secondary:       var(--indigo-300);
+  --color-text-action-tertiary:        var(--indigo-300);
+
+  --color-border-subtle:               var(--slate-700);
+  --color-border-strong:               var(--slate-700);
+  --color-border-stronger:             var(--indigo-700);
+
+  --color-icon-default:                var(--slate-200);
+  --color-icon-weak:                   var(--indigo-300);
+  --color-icon-weaker:                 var(--indigo-500);
+  --color-icon-weakest:                var(--indigo-700);
+  --color-icon-action-primary:         #ffffff;
+  --color-icon-action-secondary:       var(--indigo-300);
+  --color-icon-action-tertiary:        var(--indigo-300);
+
+  --color-interaction-alpha-subtle:    rgba(97, 95, 255, 0.12);
+  --color-interaction-alpha-weak:      rgba(97, 95, 255, 0.06);
+  --color-interaction-alpha-strong:    rgba(97, 95, 255, 0.24);
+}
+
+/* ============================================================
+   Rainy mode — overcast slate, cool and muted (Tailwind v4 slate)
+   ============================================================ */
+.rainy {
+  --color-bg-base:                     var(--slate-100);
+  --color-bg-subtle:                   var(--slate-200);
+  --color-bg-strong:                   var(--slate-300);
+  --color-bg-inverted:                 var(--slate-900);
+
+  --color-bg-action-primary-default:   var(--slate-600);
+  --color-bg-action-primary-hover:     var(--slate-700);
+  --color-bg-action-primary-pressed:   var(--slate-800);
+  --color-bg-action-secondary-default: var(--slate-200);
+  --color-bg-action-secondary-hover:   var(--slate-300);
+  --color-bg-action-secondary-pressed: var(--slate-400);
+  --color-bg-action-tertiary-default:  var(--slate-100);
+  --color-bg-action-tertiary-hover:    var(--slate-200);
+  --color-bg-action-tertiary-pressed:  var(--slate-300);
+
+  --color-text-default:                var(--slate-900);
+  --color-text-weak:                   var(--slate-700);
+  --color-text-weaker:                 var(--slate-500);
+  --color-text-weakest:                var(--slate-400);
+  --color-text-inverted:               var(--slate-100);
+  --color-text-action-primary:         var(--slate-100);
+  --color-text-action-secondary:       var(--slate-700);
+  --color-text-action-tertiary:        var(--slate-700);
+
+  --color-border-subtle:               var(--slate-300);
+  --color-border-strong:               var(--slate-400);
+  --color-border-stronger:             var(--slate-500);
+
+  --color-icon-default:                var(--slate-900);
+  --color-icon-weak:                   var(--slate-700);
+  --color-icon-weaker:                 var(--slate-500);
+  --color-icon-weakest:                var(--slate-400);
+  --color-icon-action-primary:         var(--slate-100);
+  --color-icon-action-secondary:       var(--slate-700);
+  --color-icon-action-tertiary:        var(--slate-700);
+
+  --color-interaction-alpha-subtle:    rgba(15, 23, 43, 0.08);
+  --color-interaction-alpha-weak:      rgba(15, 23, 43, 0.04);
+  --color-interaction-alpha-strong:    rgba(15, 23, 43, 0.16);
 }
 
 /* ============================================================
